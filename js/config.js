@@ -13,8 +13,8 @@ window.KM_CONFIG = {
   CHAIN_ID: 1,
   SITE_URL: "https://kekiusmaximus.lol",
 
-  CA: "TBA",
-  X_URL: "",
+  CA: "0x4131e85e7715890cc0237a801b6db9b764369FDd",
+  X_URL: "https://x.com/kekius_onX",
   TG_URL: "",
 
   // Ethereum links
